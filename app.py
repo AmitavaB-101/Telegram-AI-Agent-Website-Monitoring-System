@@ -347,15 +347,15 @@ def run_ga6_monitor():
                         inp = page.locator("textarea, input[type='text'], input[type='url']").first
                         inp.fill(answer)
 
-                        check_btn = page.get_by_role("button", name="Check")
+                        check_btn = page.get_by_role("button", name="Check", exact=True)
                         if check_btn.count() > 0:
                             check_btn.last.click()
                             page.wait_for_timeout(5000)
 
-                        save_btn = page.get_by_role("button", name="Save")
+                        save_btn = page.get_by_role("button", name="Save", exact=True)
                         if save_btn.count() > 0:
                             save_btn.first.click()
-                            page.wait_for_timeout(3000)
+                            page.wait_for_timeout(5000)
 
                         new_text = page.inner_text("body")
                         if "Best score: 1" in new_text or "2 / 2" in new_text:

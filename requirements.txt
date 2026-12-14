@@ -1,0 +1,12 @@
+telethon
+google-genai
+gradio
+spaces
+requests
+beautifulsoup4
+pandas
+numpy
+pypdf
+openpyxl
+playwright
+pillow
